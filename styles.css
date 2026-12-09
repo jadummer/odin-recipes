@@ -8,6 +8,8 @@ a {
     color: #2D6A4F;
 }
 
-img p {
+.image-caption {
     display: inline-block;
+    margin: 0px;
+    text-align: center;
 }
