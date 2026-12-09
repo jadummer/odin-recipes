@@ -11,7 +11,7 @@ a {
 .image-caption {
     display: inline-block;
     margin: 0px;
-    text-align: center;
+    text-align: left;
 }
 
 .image-caption img {
