@@ -7,3 +7,7 @@ body {
 a {
     color: #2D6A4F;
 }
+
+img {
+    display: inline-block;
+}
