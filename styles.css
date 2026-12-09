@@ -3,3 +3,7 @@ body {
     background-color: #F5F5F0;
     color: #2B2B1D;
 }
+
+a:link {
+    color: #2D6A4F;
+}
